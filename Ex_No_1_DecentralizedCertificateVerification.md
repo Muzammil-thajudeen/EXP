@@ -1,4 +1,8 @@
 ### Experiment 1: Decentralized Certificate Verification
+## Name:Mohamed Muzammil T
+## Reg No:212225100027
+
+
 ## Aim:
   To develop a smart contract for issuing and verifying academic certificates on Ethereum, preventing forgery and ensuring authenticity.
 ## Algorithm:
@@ -39,5 +43,9 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
-# Result:
+# Output:
+<img width="1917" height="827" alt="image" src="https://github.com/user-attachments/assets/d60e098e-14e1-4bc0-bbd1-e1979fd3c9b1" />
 
+
+# Result:
+Thus, the smart contract for decentralized certificate verification was successfully developed and deployed on the Ethereum blockchain.
