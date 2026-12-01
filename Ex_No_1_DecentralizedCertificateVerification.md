@@ -44,7 +44,7 @@ High-Level Overview:
 ● Shows how blockchain can be used in education and credential verification.
 ```
 # Output:
-<img width="1917" height="827" alt="image" src="https://github.com/user-attachments/assets/d60e098e-14e1-4bc0-bbd1-e1979fd3c9b1" />
+<img width="1518" height="745" alt="WhatsApp Image 2026-12-01 at 7 36 48 PM" src="https://github.com/user-attachments/assets/4b1c172e-9e1a-4658-9aa1-7c9104ed6f30" />
 
 
 # Result:
